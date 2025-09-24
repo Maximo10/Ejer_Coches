@@ -15,9 +15,6 @@ public class Coches extends Thread{
         System.out.println("La carrera ha enpezado...");
         while (distacnia_recorrida<=distancia_fin){
             System.out.println(nombre + "Ha iniciado la carrera con " + (distacnia_recorrida+1) + " de "+ distancia_fin);
-            try{
-                int velocidad_alcanzada=(int) (Math.random())
-            }
         }
     }
 }
