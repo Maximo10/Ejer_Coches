@@ -22,7 +22,7 @@ public class Grand_Prix {
                     default:
                         medalla = "🏁";
                 }
-                System.out.println(medalla + " ¡Posición " + (i + 1) + ": " + Podio.get(i) + "!");
+                System.out.println(medalla + "¡Posición " + (i + 1) + ": " + Podio.get(i) + "!");
             }
 
         }
