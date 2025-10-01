@@ -3,18 +3,21 @@ public class Coches extends Thread {
     int distanciaRecorrida;
     int velocidadMaxima;
     int distanciaFin;
+    Grand_Prix Gran_Premio;
 
-    public Coches(String nombre, int velocidadMaxima, int distanciaFin) {
+    //Vasriable para establecer la posicion de llegada
+    //static int posicionLlegada=1;
+
+    public Coches(String nombre, int velocidadMaxima, int distanciaFin,Grand_Prix Gran_Premio ) {
         this.nombre = nombre;
         this.velocidadMaxima = velocidadMaxima;
         this.distanciaRecorrida = 0;
         this.distanciaFin = distanciaFin;
+        this.Gran_Premio=Gran_Premio;
     }
-
     @Override
     public void run() {
         System.out.println(nombre + " ha iniciado la carrera con velocidad máxima de " + velocidadMaxima);
-
         while (distanciaRecorrida < distanciaFin) {
             // avanzar una cantidad aleatoria hasta su velocidad máxima
             int avance = (int)(Math.random() * velocidadMaxima) + 1;
@@ -32,7 +35,10 @@ public class Coches extends Thread {
                 e.printStackTrace();
             }
         }
-
         System.out.println("🏁 " + nombre + " ha llegado a la meta!");
+        Gran_Premio.ver_podio(nombre);
+        // Asignar posición de llegada
+        //System.out.println("🏆 " + nombre + " ha llegado en la posición " + posicionLlegada);
+        //posicionLlegada++;
     }
 }
